@@ -1,11 +1,11 @@
 # Lab: Inspecting Listening TCP and UDP Sockets with `ss`
 
-**Series:** linux-ops-mastery — RHCSA Networking
-**Subjects covered:** Socket inventory, `ss` from `iproute2`, `-t` TCP, `-u` UDP, `-n` numeric ports, `-a` all states, `-l` listening only, `-p` process mapping (root), IPv4 filtering (`-4`), correlating **LISTEN** rows with services, replacing deprecated `netstat`
-**Career arcs covered:** RHCSA (service troubleshooting on EX200), RHCE (post-deploy verification playbooks), SRE ("who holds port 443?"), DevOps (Compose port clashes), AI/MLOps (TensorBoard / Jupyter port hygiene on shared GPU servers)
-**Prerequisite:** Basic systemd unit awareness (`systemctl status`) — helpful but not mandatory
-**Time Estimate:** 35 to 50 minutes
-**Difficulty arc:** Task 1 foundation · 2–3 core `ss` filters · 4–5 map sockets to PIDs · 6 exam-realistic capstone
+- **Series:** linux-ops-mastery — RHCSA Networking
+- **Subjects covered:** Socket inventory, `ss` from `iproute2`, `-t` TCP, `-u` UDP, `-n` numeric ports, `-a` all states, `-l` listening only, `-p` process mapping (root), IPv4 filtering (`-4`), correlating **LISTEN** rows with services, replacing deprecated `netstat`
+- **Career arcs covered:** RHCSA (service troubleshooting on EX200), RHCE (post-deploy verification playbooks), SRE ("who holds port 443?"), DevOps (Compose port clashes), AI/MLOps (TensorBoard / Jupyter port hygiene on shared GPU servers)
+- **Prerequisite:** Basic systemd unit awareness (`systemctl status`) — helpful but not mandatory
+- **Time Estimate:** 35 to 50 minutes
+- **Difficulty arc:** Task 1 foundation · 2–3 core `ss` filters · 4–5 map sockets to PIDs · 6 exam-realistic capstone
 
 ---
 
